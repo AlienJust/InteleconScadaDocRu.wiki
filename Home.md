@@ -1,3 +1,3 @@
 Welcome to the InteleconScadaDocRu wiki!
 
-Бэкап данных
+[[Бэкап данных|Резервное копирование данных]]
